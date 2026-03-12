@@ -380,3 +380,64 @@ prompt_ensemble_daisee = [
         "A student completely absorbed in learning."
     ]
 ]
+
+# FER2013 Classes (7 classes): Angry, Disgust, Fear, Happy, Neutral, Sad, Surprise
+class_names_fer2013 = ['Angry', 'Disgust', 'Fear', 'Happy', 'Neutral', 'Sad', 'Surprise']
+
+class_names_with_context_fer2013 = [
+    "A person shows anger.",
+    "A person shows disgust.",
+    "A person shows fear.",
+    "A person shows happiness.",
+    "A person shows neutrality.",
+    "A person shows sadness.",
+    "A person shows surprise."
+]
+
+class_descriptor_fer2013 = [
+    "A face with an angry expression, furrowed brows, tightened jaw, and intense glare.",
+    "A face with a disgusted expression, wrinkled nose, raised upper lip, and narrowed eyes.",
+    "A face with a fearful expression, wide open eyes, raised eyebrows, and tense open mouth.",
+    "A face with a happy expression, raised cheeks, bright eyes, and a wide smile.",
+    "A face with a neutral expression, relaxed muscles, calm eyes, and a closed mouth.",
+    "A face with a sad expression, drooping eyelids, downturned mouth corners, and furrowed inner brows.",
+    "A face with a surprised expression, raised eyebrows, wide open eyes, and dropped jaw."
+]
+
+prompt_ensemble_fer2013 = [
+    [ # Angry
+        "A photo of an angry face.",
+        "A face with furrowed brows and a glare.",
+        "A person expressing anger with tightened jaw and intense eyes."
+    ],
+    [ # Disgust
+        "A photo of a disgusted face.",
+        "A face with a wrinkled nose and raised upper lip.",
+        "A person expressing disgust with narrowed eyes."
+    ],
+    [ # Fear
+        "A photo of a fearful face.",
+        "A face with wide open eyes and raised eyebrows.",
+        "A person expressing fear with a tense, open mouth."
+    ],
+    [ # Happy
+        "A photo of a happy face.",
+        "A smiling face with raised cheeks and bright eyes.",
+        "A person expressing happiness and joy."
+    ],
+    [ # Neutral
+        "A photo of a neutral face.",
+        "A calm face with no strong emotion.",
+        "A person with a relaxed, expressionless face."
+    ],
+    [ # Sad
+        "A photo of a sad face.",
+        "A face with downturned mouth and drooping eyelids.",
+        "A person expressing sadness and sorrow."
+    ],
+    [ # Surprise
+        "A photo of a surprised face.",
+        "A face with an open mouth and wide eyes.",
+        "A person expressing surprise with raised eyebrows."
+    ]
+]

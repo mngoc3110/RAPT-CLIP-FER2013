@@ -184,15 +184,22 @@ class VideoDataset(data.Dataset):
         return self.get(record, segment_indices)
 
     def get(self, record, indices):
-        # Check if record.path is a directory (frames) or a file (video)
+        # Check if record.path is a directory (frames), a single image, or a video file
         if os.path.isdir(record.path):
             video_frames_path = glob.glob(os.path.join(record.path, '*'))
             video_frames_path.sort()
             num_real_frames = len(video_frames_path)
             is_video_file = False
+            is_single_image = False
+        elif record.path.lower().endswith(('.jpg', '.jpeg', '.png', '.bmp', '.webp')):
+            # Single image file (e.g., FER2013, CAER-S)
+            num_real_frames = 1
+            is_video_file = False
+            is_single_image = True
         else:
             # Assume it's a video file
             is_video_file = True
+            is_single_image = False
             cap = cv2.VideoCapture(record.path)
             num_real_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
             # Don't release cap yet, we need it to read frames
@@ -219,7 +226,12 @@ class VideoDataset(data.Dataset):
                 box = None
                 
                 # 1. Read Image
-                if is_video_file:
+                if is_single_image:
+                    try:
+                        img_pil = Image.open(record.path).convert('RGB')
+                    except:
+                        img_pil = Image.new('RGB', (self.image_size, self.image_size))
+                elif is_video_file:
                     cap.set(cv2.CAP_PROP_POS_FRAMES, p)
                     ret, frame = cap.read()
                     if ret:

@@ -5,6 +5,9 @@
 /CKPlus_Dataset/
 /DAiSEE/
 /Student_FER_Dataset/
+dataset/
+outputs/
+paper.zip
 
 # Annotations (generated)
 daisee_annotations/

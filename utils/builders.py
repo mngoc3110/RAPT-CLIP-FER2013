@@ -89,6 +89,11 @@ def get_class_info(args: argparse.Namespace) -> Tuple[list, list]:
         class_names_with_context = class_names_with_context_caer
         class_descriptor = class_descriptor_caer
         ensemble_prompts = prompt_ensemble_caer
+    elif dataset_name == "FER2013":
+        class_names = class_names_fer2013
+        class_names_with_context = class_names_with_context_fer2013
+        class_descriptor = class_descriptor_fer2013
+        ensemble_prompts = prompt_ensemble_fer2013
     else:
         raise NotImplementedError(f"Dataset '{dataset_name}' is not implemented yet.")
 

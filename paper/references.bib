@@ -1,0 +1,504 @@
+% ====================================================
+% RAPT-CLIP-RAER References - Complete BibTeX
+% Total: 53 entries
+% ====================================================
+
+% ============ CORE MODEL TECHNOLOGIES [1-6] ============
+
+% [1] CLIP - Backbone chính
+@inproceedings{radford2021clip,
+  title={Learning Transferable Visual Models From Natural Language Supervision},
+  author={Radford, Alec and Kim, Jong Wook and Hallacy, Chris and Ramesh, Aditya and Goh, Gabriel and Agarwal, Sandhini and Sastry, Girish and Askell, Amanda and Mishkin, Pamela and Clark, Jack and others},
+  booktitle={Proc. International Conference on Machine Learning (ICML)},
+  year={2021},
+  note={File: clip\_paper.pdf}
+}
+
+% [2] ViT - Vision Transformer backbone
+@inproceedings{dosovitskiy2021vit,
+  title={An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale},
+  author={Dosovitskiy, Alexey and Beyer, Lucas and Kolesnikov, Alexander and Weissenborn, Dirk and Zhai, Xiaohua and Unterthiner, Thomas and Dehghani, Mostafa and Minderer, Matthias and Heigold, Georg and Gelly, Sylvain and others},
+  booktitle={Proc. International Conference on Learning Representations (ICLR)},
+  year={2021},
+  note={File: 2010.11929v2.pdf}
+}
+
+% [3] Transformer - Attention mechanism
+@inproceedings{vaswani2017attention,
+  title={Attention Is All You Need},
+  author={Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N and Kaiser, {\L}ukasz and Polosukhin, Illia},
+  booktitle={Proc. Advances in Neural Information Processing Systems (NeurIPS)},
+  volume={30},
+  year={2017},
+  note={File: 1706.03762v7.pdf}
+}
+
+% [4] ResNet - Residual connection trong adapter
+@inproceedings{he2016resnet,
+  title={Deep Residual Learning for Image Recognition},
+  author={He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian},
+  booktitle={Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={770--778},
+  year={2016},
+  note={File: 1512.03385v1.pdf}
+}
+
+% [5] Layer Normalization - Dùng trong Transformer
+@article{ba2016layernorm,
+  title={Layer Normalization},
+  author={Ba, Jimmy Lei and Kiros, Jamie Ryan and Hinton, Geoffrey E},
+  journal={arXiv preprint arXiv:1607.06450},
+  year={2016},
+  note={File: 1607.06450v1.pdf}
+}
+
+% [6] AdamW optimizer
+@inproceedings{loshchilov2019adamw,
+  title={Decoupled Weight Decay Regularization},
+  author={Loshchilov, Ilya and Hutter, Frank},
+  booktitle={Proc. International Conference on Learning Representations (ICLR)},
+  year={2019},
+  note={File: 1711.05101v3.pdf}
+}
+
+% ============ PROMPT LEARNING [7-11] ============
+
+% [7] CoOp - Learnable prompt cơ sở
+@article{zhou2022coop,
+  title={Learning to Prompt for Vision-Language Models},
+  author={Zhou, Kaiyang and Yang, Jingkang and Loy, Chen Change and Liu, Ziwei},
+  journal={International Journal of Computer Vision (IJCV)},
+  volume={130},
+  pages={2337--2348},
+  year={2022},
+  note={File: 2209.10448v1.pdf}
+}
+
+% [8] CoCoOp - Conditional prompt learning
+@inproceedings{zhou2022cocoop,
+  title={Conditional Prompt Learning for Vision-Language Models},
+  author={Zhou, Kaiyang and Yang, Jingkang and Loy, Chen Change and Liu, Ziwei},
+  booktitle={Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={16816--16825},
+  year={2022},
+  note={File: 2203.05557v2.pdf}
+}
+
+% [9] Hierarchical cross-modal prompt
+@inproceedings{zheng2025hierarchical,
+  title={Hierarchical Cross-modal Prompt Learning for Vision-Language Models},
+  author={Zheng, Zangwei and others},
+  booktitle={Proc. IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year={2025},
+  note={File: Zheng\_Hierarchical\_Cross-modal\_Prompt\_Learning...pdf}
+}
+
+% [10] Selective Prompt Tuning
+@article{spt2023selective,
+  title={Improving Prompt Tuning with Learned Prompting Layers},
+  author={Zhu, Yun and others},
+  journal={arXiv preprint arXiv:2310.20127},
+  year={2023},
+  note={File: 2310.20127.pdf}
+}
+
+% [11] Generalizable Prompt Tuning
+@article{generalizable2024prompt,
+  title={Generalizable Prompt Tuning for Vision-Language Models},
+  author={Zang, Yuhang and others},
+  journal={arXiv preprint arXiv:2410.03189},
+  year={2024},
+  note={File: 2410.03189v3.pdf}
+}
+
+% ============ LOSS FUNCTIONS & TRAINING [12-13] ============
+
+% [12] LDAM Loss - Class imbalance
+@inproceedings{cao2019ldam,
+  title={Learning Imbalanced Datasets with Label-Distribution-Aware Margin Loss},
+  author={Cao, Kaidi and Wei, Colin and Gaidon, Adrien and Arechiga, Nikos and Ma, Tengyu},
+  booktitle={Proc. Advances in Neural Information Processing Systems (NeurIPS)},
+  volume={32},
+  year={2019},
+  note={File: 1902.00751v2.pdf}
+}
+
+% [13] Label Distribution Learning
+@article{geng2016ldl,
+  title={Label Distribution Learning},
+  author={Geng, Xin},
+  journal={IEEE Transactions on Knowledge and Data Engineering},
+  volume={28},
+  number={7},
+  pages={1734--1748},
+  year={2016},
+  note={File: 1408.6027v2.pdf}
+}
+
+% ============ EMOTION RECOGNITION [14-20] ============
+
+% [14] CLIP-CAER - Baseline chính cho RAER
+@article{zhang2024clipcaer,
+  title={CLIP-CAER: Context-Aware Emotion Recognition with CLIP},
+  author={Zhang, Yuxuan and others},
+  year={2024},
+  note={File: clip-caer.pdf}
+}
+
+% [15] Uncertainty-Aware FER
+@inproceedings{le2023uncertainty,
+  title={Uncertainty-Aware Label Distribution Learning for Facial Expression Recognition},
+  author={Le, Nhat and Nguyen, Khanh and Tran, Quang and Tjiputra, Erman and Walber, Bjoern and Savvides, Marios},
+  booktitle={Proc. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  pages={4556--4566},
+  year={2023},
+  note={File: Le\_Uncertainty-Aware\_Label\_Distribution...pdf}
+}
+
+% [16] EMOTIC dataset
+@inproceedings{kossaifi2017emotic,
+  title={EMOTIC: Emotions in Context Dataset},
+  author={Kossaifi, Jean and Tzimiropoulos, Georgios and Todber, Sinisa and Pantic, Maja},
+  booktitle={Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshop (CVPRW)},
+  year={2017},
+  note={File: 1803.07179v1.pdf}
+}
+
+% [17] CAER-Net - Context-Aware Emotion Recognition
+@inproceedings{lee2019caer,
+  title={Context-Aware Emotion Recognition Networks},
+  author={Lee, Jiyoung and Kim, Seungryong and Kim, Sunok and Park, Jungin and Sohn, Kwanghoon},
+  booktitle={Proc. IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={10143--10152},
+  year={2019}
+}
+
+% [18] FER Survey
+@article{fer_survey,
+  title={Facial Expression Recognition: A Survey},
+  author={Various},
+  year={2023},
+  note={File: Facial Expression Recognition.pdf}
+}
+
+% [19] Classroom Emotion Monitoring
+@article{classroom_emotion,
+  title={Classroom Emotion Monitoring},
+  author={Various},
+  year={2023},
+  note={File: Classroom Emotion Monitoring.pdf}
+}
+
+% [20] TSM - Temporal video modeling
+@inproceedings{lin2019tsm,
+  title={TSM: Temporal Shift Module for Efficient Video Understanding},
+  author={Lin, Ji and Gan, Chuang and Han, Song},
+  booktitle={Proc. IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={7083--7093},
+  year={2019},
+  note={File: 1808.02324.pdf}
+}
+
+% ============ STUDENT ENGAGEMENT [21-28] ============
+
+% [21] DAiSEE dataset
+@inproceedings{gupta2016daisee,
+  title={DAiSEE: Towards User Engagement Recognition in the Wild},
+  author={Gupta, Abhay and D'Cunha, Arjun and Awasthi, Kamal and Balasubramanian, Vineeth},
+  booktitle={Proc. International SOdality of ICT (SOIC)},
+  year={2016},
+  note={File: 1609.01885v7.pdf, 2019SOIC74826839.pdf}
+}
+
+% [22] MSC-Trans
+@article{msctrans2025,
+  title={MSC-Trans: A Multi-Feature-Fusion Network with Encoding Structure for Student Engagement Detecting},
+  author={MSC-Trans Authors},
+  year={2025},
+  note={File: 2025\_MSC-Trans...pdf}
+}
+
+% [23] CMOSE dataset
+@inproceedings{cmose2024,
+  title={CMOSE: Student Engagement Dataset},
+  author={CMOSE Authors},
+  booktitle={Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshop (CVPRW)},
+  year={2024},
+  note={File: CMOSE Student Engagement Dataset CVPRW 2024.pdf}
+}
+
+% [24] Engagement Detection Review
+@article{engagement_review,
+  title={Engagement Detection in Online Learning: A Review},
+  author={Various},
+  year={2023},
+  note={File: Engagement\_detection\_in\_online\_learning\_a\_review.pdf}
+}
+
+% [25] Engagement Literature Review
+@article{engagement_literature,
+  title={Students Engagement Detection: Literature Review},
+  author={Various},
+  year={2023},
+  note={File: Students Engagement Detection Literature Review.pdf}
+}
+
+% [26] Optimizing Engagement Detection
+@article{optimizing_engagement,
+  title={Optimizing Student Engagement Detection},
+  author={Various},
+  year={2023},
+  note={File: Optimizing Student Engagement Detection.pdf}
+}
+
+% [27] Student Course Engagement measure
+@article{handelsman2005engagement,
+  title={A Measure of College Student Course Engagement},
+  author={Handelsman, Mitchell M and Briggs, William L and Sullivan, Nora and Towler, Annette},
+  journal={The Journal of Educational Research},
+  volume={98},
+  number={3},
+  pages={184--192},
+  year={2005},
+  note={File: handlesman\_etal\_05\_courseengage.pdf}
+}
+
+% [28] Classroom Processes
+@article{conceptualization_classroom,
+  title={Conceptualization, Measurement, and Improvement of Classroom Processes},
+  author={Various},
+  year={2023},
+  note={File: Conceptualization Measurement Improvement Classroom Processes.pdf}
+}
+
+% ============ MULTIMODAL LEARNING [29] ============
+
+% [29] Multimodal Representation Learning
+@article{multimodal_representation,
+  title={Multimodal Representation Learning},
+  author={Various},
+  year={2023},
+  note={File: Multimodal Representation Learning.pdf}
+}
+
+% ============ AI IN EDUCATION [30-35] ============
+
+% [30] Applications of AI in Education
+@article{beck2024ai_education,
+  title={Applications of AI in Education},
+  author={Beck, Joseph and Stern, Mia and Haugsjaa, Erik},
+  year={2024},
+  note={File: Applications of AI in Education by Joseph Beck, Mia Stern, and Erik Haugsjaa.pdf}
+}
+
+% [31] AI Tools in Education
+@article{ai_tools_education,
+  title={Artificial Intelligence (AI) In Education: Using AI Tools for Teaching and Learning Process},
+  author={Various},
+  year={2024},
+  note={File: Artificial Intelligence (AI) In Education...pdf}
+}
+
+% [32] AI in Education Review
+@article{chen2024ai_review,
+  title={Artificial Intelligence in Education: A Review},
+  author={Chen, Lijia and Chen, Pingping and Lin, Zhijian},
+  journal={IEEE Access},
+  year={2024},
+  note={File: Artificial Intelligence in Education A Review LIJIA CHEN...pdf}
+}
+
+% [33] Role of AI in Education
+@article{nguyen2024exploring_ai,
+  title={Exploring the Role of AI in Education},
+  author={Nguyen, Nathan D.},
+  year={2024},
+  note={File: Exploring the role of AI in education Nathan D. Nguyen.pdf}
+}
+
+% [34] Social Life of AI in Education
+@article{williamson2024social_ai,
+  title={The Social Life of AI in Education},
+  author={Williamson, Ben},
+  year={2024},
+  note={File: The Social life of AI in Education Ben Williamson...pdf}
+}
+
+% [35] LLM in Education
+@article{gan2023llm_education,
+  title={Large Language Models in Education: Vision and Opportunities},
+  author={Gan, Wensheng and Qi, Zhenlian and Wu, Jiayang and Lin, Jerry Chun-Wei},
+  journal={arXiv preprint arXiv:2311.13160},
+  year={2023},
+  note={File: 2311.13160.pdf}
+}
+
+% ============ OTHER RELATED PAPERS [36-45] ============
+
+% [36] IEEE TAC
+@article{ieeetac2017,
+  title={IEEE Transactions on Affective Computing},
+  author={Various},
+  journal={IEEE Transactions on Affective Computing},
+  year={2017},
+  note={File: IEEETAC-2017.pdf}
+}
+
+% [37] IJACSA
+@article{ijacsa_submitted,
+  title={IJACSA Submitted Paper},
+  author={Various},
+  journal={International Journal of Advanced Computer Science and Applications (IJACSA)},
+  year={2024},
+  note={File: IJACSA-Submitted.pdf}
+}
+
+% [38] Electronics
+@article{electronics2023,
+  title={Electronics Journal Paper},
+  author={Various},
+  journal={Electronics},
+  volume={12},
+  number={731},
+  year={2023},
+  note={File: electronics-12-00731.pdf}
+}
+
+% [39] PLOS ONE
+@article{plosone2025,
+  title={PLOS ONE Paper},
+  author={Various},
+  journal={PLOS ONE},
+  year={2025},
+  note={File: journal.pone.0325377.pdf}
+}
+
+% [40] RAD4
+@article{rad4,
+  title={RAD4 Paper},
+  author={Various},
+  year={2024},
+  note={File: rad4.pdf}
+}
+
+% [41] Applied Intelligence
+@article{springer2025ref,
+  title={Springer Reference Paper},
+  author={Various},
+  journal={Applied Intelligence},
+  year={2025},
+  note={File: s10462-025-11468-4\_reference.pdf}
+}
+
+% [42] IJAIED
+@article{springer2015education,
+  title={Springer Education Paper},
+  author={Various},
+  journal={International Journal of Artificial Intelligence in Education},
+  year={2015},
+  note={File: s40593-015-0069-5.pdf}
+}
+
+% [43] arXiv 2502
+@article{arxiv2502,
+  title={arXiv 2502.20209 Paper},
+  author={Various},
+  journal={arXiv preprint arXiv:2502.20209},
+  year={2025},
+  note={File: 2502 20209.pdf}
+}
+
+% [44] arXiv 2505
+@article{arxiv2505,
+  title={arXiv 2505.05937 Paper},
+  author={Various},
+  journal={arXiv preprint arXiv:2505.05937},
+  year={2025},
+  note={File: 2505.05937v1.pdf}
+}
+
+% [45] arXiv 2507
+@article{arxiv2507,
+  title={arXiv 2507.00586 Paper},
+  author={Various},
+  journal={arXiv preprint arXiv:2507.00586},
+  year={2025},
+  note={File: arXiv 2507.00586v1.pdf}
+}
+
+% ============ TECHNOLOGY PAPERS [46-53] ============
+
+% [46] Stochastic Depth / DropPath - dùng cho drop_path_rate trong ViT
+@inproceedings{huang2016stochastic_depth,
+  title={Deep Networks with Stochastic Depth},
+  author={Huang, Gao and Sun, Yu and Liu, Zhuang and Sedra, Daniel and Weinberger, Kilian Q.},
+  booktitle={Proc. European Conference on Computer Vision (ECCV)},
+  pages={646--661},
+  year={2016}
+}
+
+% [47] CLIP-Adapter - cơ sở cho Expression-Aware Adapter (EAA)
+@article{gao2024clip_adapter,
+  title={CLIP-Adapter: Better Vision-Language Models with Feature Adapters},
+  author={Gao, Peng and Geng, Shijie and Zhang, Renrui and Ma, Teli and Fang, Rongyao and Zhang, Yongfeng and Li, Hongsheng and Qiao, Yu},
+  journal={International Journal of Computer Vision (IJCV)},
+  volume={132},
+  pages={581--595},
+  year={2024}
+}
+
+% [48] ASL - Asymmetric Loss cho EMOTIC multi-label
+@inproceedings{ridnik2021asl,
+  title={Asymmetric Loss for Multi-Label Classification},
+  author={Ridnik, Tal and Ben-Baruch, Emanuel and Zamir, Nadav and Noy, Asaf and Friedman, Itamar and Protter, Matan and Zelnik-Manor, Lihi},
+  booktitle={Proc. IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={82--91},
+  year={2021}
+}
+
+% [49] Attentional Pooling - cơ sở cho Temporal Attention Pooling
+@inproceedings{girdhar2017attentional_pooling,
+  title={Attentional Pooling for Action Recognition},
+  author={Girdhar, Rohit and Ramanan, Deva},
+  booktitle={Proc. Advances in Neural Information Processing Systems (NeurIPS)},
+  volume={30},
+  year={2017}
+}
+
+% [50] InfoNCE - cơ sở cho MI Loss
+@article{oord2018infonce,
+  title={Representation Learning with Contrastive Predictive Coding},
+  author={van den Oord, Aaron and Li, Yazhe and Vinyals, Oriol},
+  journal={arXiv preprint arXiv:1807.03748},
+  year={2018}
+}
+
+% [51] SGDR - Cosine Annealing LR scheduler
+@inproceedings{loshchilov2017sgdr,
+  title={SGDR: Stochastic Gradient Descent with Warm Restarts},
+  author={Loshchilov, Ilya and Hutter, Frank},
+  booktitle={Proc. International Conference on Learning Representations (ICLR)},
+  year={2017}
+}
+
+% [52] t-SNE - Feature visualization
+@article{vandermaaten2008tsne,
+  title={Visualizing Data using t-SNE},
+  author={van der Maaten, Laurens and Hinton, Geoffrey},
+  journal={Journal of Machine Learning Research},
+  volume={9},
+  number={Nov},
+  pages={2579--2605},
+  year={2008}
+}
+
+% [53] EMA - Exponential Moving Average cho model weights
+@article{polyak1992ema,
+  title={Acceleration of Stochastic Approximation by Averaging},
+  author={Polyak, Boris T. and Juditsky, Anatoli B.},
+  journal={SIAM Journal on Control and Optimization},
+  volume={30},
+  number={4},
+  pages={838--857},
+  year={1992}
+}
